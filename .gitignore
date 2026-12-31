@@ -16,6 +16,8 @@ test-results
 .claude/settings.local.json
 .vercel
 .wrangler
-.claude/
-
+.claude/*
+!.claude/skills/
+.claude/skills/*
+!.claude/skills/verify/
 dist-server
